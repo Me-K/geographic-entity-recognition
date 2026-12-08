@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+/data/
+/out/
+*.csv
+*.pdf
+*.zip
+*.joblib
+*.crfsuite
